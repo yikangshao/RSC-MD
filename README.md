@@ -13,7 +13,6 @@
 
 ---
 
-## 📖 目录
 ## 🚀  Release Schedule
 1.  **Model PT files, training process data, and model test result**      <code>![Done](https://img.shields.io/badge/Status-Done-brightgreen)</code>
 2.  **Finish code cleanup and upload. <code>** ![In Progress](https://img.shields.io/badge/Status-In_Progress-orange)</code>
